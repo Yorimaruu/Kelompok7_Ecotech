@@ -16,7 +16,6 @@ os.makedirs(UPLOAD, exist_ok=True)
 app = Flask(__name__)
 
 app.secret_key = os.getenv("SECRET_KEY") or secrets.token_hex(32)
-# Untuk penggunaan lokal, kunci dibuat otomatis. Untuk hosting, atur SECRET_KEY sendiri.
 app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024
 ADMIN_WA = os.getenv("ADMIN_WA", "6281365205109")
 ADMIN_EMAIL = os.getenv("ADMIN_EMAIL", "admin865@gmail.com")
